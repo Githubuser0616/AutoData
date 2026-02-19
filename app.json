@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Healthy Scan",
+    "slug": "healthy-scan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "We use your camera to scan food product barcodes."
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA"]
+    },
+    "plugins": ["expo-camera"]
+  }
+}
